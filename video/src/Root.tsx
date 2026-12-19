@@ -8,6 +8,14 @@ import { FinalBoard } from "./scenes/FinalBoard";
 import { Headlines } from "./scenes/Headlines";
 import { Intro } from "./scenes/Intro";
 import { Pyramid } from "./scenes/Pyramid";
+import { Awards } from "./season/Awards";
+import { Bracket } from "./season/Bracket";
+import { FinalStandings } from "./season/FinalStandings";
+import { Grades } from "./season/Grades";
+import { PointsChart } from "./season/PointsChart";
+import { SeasonIntro } from "./season/SeasonIntro";
+import { TopSeed } from "./season/TopSeed";
+import { SEASON_TOTAL, SeasonReview } from "./SeasonReview";
 import { RankReveal } from "./scenes/RankReveal";
 import { Scoreboard } from "./scenes/Scoreboard";
 
@@ -32,6 +40,17 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
       />
+      {/* End-of-season review */}
+      <Composition id="SeasonReview" component={SeasonReview} durationInFrames={SEASON_TOTAL} fps={30} width={1920} height={1080} />
+      <Folder name="Season-Scenes">
+        <Composition id="SeasonIntro" component={SeasonIntro} durationInFrames={120} fps={30} width={1920} height={1080} />
+        <Composition id="FinalStandings" component={FinalStandings} durationInFrames={270} fps={30} width={1920} height={1080} />
+        <Composition id="TopSeed" component={TopSeed} durationInFrames={150} fps={30} width={1920} height={1080} />
+        <Composition id="PointsChart" component={PointsChart} durationInFrames={270} fps={30} width={1920} height={1080} />
+        <Composition id="Grades" component={Grades} durationInFrames={270} fps={30} width={1920} height={1080} />
+        <Composition id="Awards" component={Awards} durationInFrames={240} fps={30} width={1920} height={1080} />
+        <Composition id="Bracket" component={Bracket} durationInFrames={300} fps={30} width={1920} height={1080} />
+      </Folder>
       {/* Standings pyramid: one tier per record */}
       <Composition id="Pyramid" component={Pyramid} durationInFrames={300} fps={30} width={1920} height={1080} />
       <Folder name="Scenes">

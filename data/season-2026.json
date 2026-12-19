@@ -1,0 +1,165 @@
+{
+  "league": "GVR",
+  "season": 2026,
+  "regularSeasonWeeks": 14,
+  "playoffTeams": 6,
+  "byes": 2,
+  "teams": [
+    {
+      "rank": 1,
+      "team": "Strange things",
+      "owner": "Taylor",
+      "abbr": "STR",
+      "color": "#8e1b2b",
+      "record": "13-1-0",
+      "pf": 2149.9,
+      "pa": 1636.4,
+      "streak": "W-12"
+    },
+    {
+      "rank": 2,
+      "team": "Chef Francisco",
+      "owner": "Fran",
+      "abbr": "CHF",
+      "color": "#d9a520",
+      "record": "10-4-0",
+      "pf": 2160.65,
+      "pa": 1723.85,
+      "streak": "W-2"
+    },
+    {
+      "rank": 3,
+      "team": "Fugitive FC",
+      "owner": "Johnny",
+      "abbr": "FFC",
+      "color": "#d7263d",
+      "record": "9-5-0",
+      "pf": 2056.9,
+      "pa": 1731.85,
+      "streak": "W-1"
+    },
+    {
+      "rank": 4,
+      "team": "Hash Marks Aaron",
+      "owner": "Aaron",
+      "abbr": "HMA",
+      "color": "#e0b43a",
+      "record": "9-5-0",
+      "pf": 2039.65,
+      "pa": 1863.05,
+      "streak": "L-1"
+    },
+    {
+      "rank": 5,
+      "team": "Val's Pals",
+      "owner": "Val",
+      "abbr": "VAL",
+      "color": "#27c24c",
+      "record": "7-7-0",
+      "pf": 1858.7,
+      "pa": 1916.85,
+      "streak": "W-4"
+    },
+    {
+      "rank": 6,
+      "team": "Messi",
+      "owner": "Colin",
+      "abbr": "MES",
+      "color": "#b8323f",
+      "record": "6-8-0",
+      "pf": 1746.1,
+      "pa": 1877.2,
+      "streak": "L-1"
+    },
+    {
+      "rank": 7,
+      "team": "Augie's Wins",
+      "owner": "Augie",
+      "abbr": "AUG",
+      "color": "#6b4bc4",
+      "record": "6-8-0",
+      "pf": 1715.4,
+      "pa": 1914.1,
+      "streak": "L-3"
+    },
+    {
+      "rank": 8,
+      "team": "Pick 6 Cesar",
+      "owner": "Cesar",
+      "abbr": "P6C",
+      "color": "#f26b38",
+      "record": "6-8-0",
+      "pf": 1646.6,
+      "pa": 1918.15,
+      "streak": "L-6"
+    },
+    {
+      "rank": 9,
+      "team": "Sack Dance Nathan",
+      "owner": "Nate",
+      "abbr": "SDN",
+      "color": "#2f5fd0",
+      "record": "6-8-0",
+      "pf": 1612.5,
+      "pa": 1671.95,
+      "streak": "W-1"
+    },
+    {
+      "rank": 10,
+      "team": "Melissa the Blitz-a",
+      "owner": "Melissa",
+      "abbr": "MEL",
+      "color": "#c05bd6",
+      "record": "5-9-0",
+      "pf": 1982.95,
+      "pa": 2132.25,
+      "streak": "L-4"
+    },
+    {
+      "rank": 11,
+      "team": "Cats&Stuff",
+      "owner": "Katie",
+      "abbr": "CAT",
+      "color": "#1aa7b8",
+      "record": "5-9-0",
+      "pf": 1742.4,
+      "pa": 1876.2,
+      "streak": "W-1"
+    },
+    {
+      "rank": 12,
+      "team": "Injured Reserves",
+      "owner": "Greg",
+      "abbr": "IR",
+      "color": "#6f8f2e",
+      "record": "2-12-0",
+      "pf": 1390.1,
+      "pa": 1840.0,
+      "streak": "L-1"
+    }
+  ],
+  "quarterfinals": {
+    "week": 15,
+    "note": "Scores are Yahoo projections; games not yet played",
+    "byes": [
+      "Strange things",
+      "Chef Francisco"
+    ],
+    "games": [
+      {
+        "high": "Hash Marks Aaron",
+        "low": "Val's Pals",
+        "highProj": 152.64,
+        "lowProj": 142.58,
+        "winnerPlays": "Strange things"
+      },
+      {
+        "high": "Fugitive FC",
+        "low": "Messi",
+        "highProj": 157.42,
+        "lowProj": 103.98,
+        "winnerPlays": "Chef Francisco"
+      }
+    ]
+  }
+}
