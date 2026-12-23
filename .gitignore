@@ -1,0 +1,3 @@
+# Raw game recordings and exported clips stay out of git (GitHub rejects files over 100 MB)
+footage/
+*_highlights/
