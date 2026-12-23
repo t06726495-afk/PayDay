@@ -1,0 +1,313 @@
+{
+  "league": "GVR",
+  "season": 2026,
+  "quarterfinals": {
+    "week": 15,
+    "games": [
+      {
+        "winner": "Hash Marks Aaron",
+        "winnerScore": 159.55,
+        "loser": "Val's Pals",
+        "loserScore": 125.75
+      },
+      {
+        "winner": "Fugitive FC",
+        "winnerScore": 150.1,
+        "loser": "Messi",
+        "loserScore": 102.1
+      }
+    ]
+  },
+  "semifinals": {
+    "week": 16,
+    "note": "Yahoo projected points and win probability; games not yet played",
+    "games": [
+      {
+        "top": {
+          "team": "Strange things",
+          "seed": 1,
+          "proj": 153.01,
+          "winPct": 52,
+          "lineup": [
+            {
+              "pos": "QB",
+              "player": "C. Williams",
+              "team": "CHI",
+              "proj": 28.66
+            },
+            {
+              "pos": "QB",
+              "player": "J. Daniels",
+              "team": "WAS",
+              "proj": 25.64
+            },
+            {
+              "pos": "RB",
+              "player": "S. Tucker",
+              "team": "TB",
+              "proj": 15.52
+            },
+            {
+              "pos": "RB",
+              "player": "J. Williams",
+              "team": "DAL",
+              "proj": 13.23
+            },
+            {
+              "pos": "WR",
+              "player": "A. St. Brown",
+              "team": "DET",
+              "proj": 15.45,
+              "status": "Q"
+            },
+            {
+              "pos": "WR",
+              "player": "E. Ayomanor",
+              "team": "TEN",
+              "proj": 9.81
+            },
+            {
+              "pos": "TE",
+              "player": "B. Bowers",
+              "team": "LV",
+              "proj": 15.67
+            },
+            {
+              "pos": "W/R/T",
+              "player": "C. Brown",
+              "team": "CIN",
+              "proj": 11.22,
+              "status": "Q"
+            },
+            {
+              "pos": "K",
+              "player": "B. Aubrey",
+              "team": "DAL",
+              "proj": 10.49
+            },
+            {
+              "pos": "DEF",
+              "player": "Jets",
+              "team": "NYJ",
+              "proj": 7.32
+            }
+          ]
+        },
+        "bottom": {
+          "team": "Hash Marks Aaron",
+          "seed": 4,
+          "proj": 149.88,
+          "winPct": 48,
+          "lineup": [
+            {
+              "pos": "QB",
+              "player": "C. Stroud",
+              "team": "HOU",
+              "proj": 26.35
+            },
+            {
+              "pos": "QB",
+              "player": "F. Mendoza",
+              "team": "LV",
+              "proj": 30.25
+            },
+            {
+              "pos": "RB",
+              "player": "C. McCaffrey",
+              "team": "SF",
+              "proj": 17.22
+            },
+            {
+              "pos": "RB",
+              "player": "J. Cook III",
+              "team": "BUF",
+              "proj": 15.39
+            },
+            {
+              "pos": "WR",
+              "player": "R. Odunze",
+              "team": "CHI",
+              "proj": 11.28
+            },
+            {
+              "pos": "WR",
+              "player": "K. Shakir",
+              "team": "BUF",
+              "proj": 9.61
+            },
+            {
+              "pos": "TE",
+              "player": "T. McBride",
+              "team": "ARI",
+              "proj": 13.03
+            },
+            {
+              "pos": "W/R/T",
+              "player": "J. Croskey-Merritt",
+              "team": "WAS",
+              "proj": 8.69
+            },
+            {
+              "pos": "K",
+              "player": "M. Gay",
+              "team": "LV",
+              "proj": 10.31
+            },
+            {
+              "pos": "DEF",
+              "player": "Saints",
+              "team": "NO",
+              "proj": 7.75
+            }
+          ]
+        }
+      },
+      {
+        "top": {
+          "team": "Fugitive FC",
+          "seed": 3,
+          "proj": 157.28,
+          "winPct": 48,
+          "lineup": [
+            {
+              "pos": "QB",
+              "player": "B. Young",
+              "team": "CAR",
+              "proj": 27.09
+            },
+            {
+              "pos": "QB",
+              "player": "S. Rattler",
+              "team": "NO",
+              "proj": 28.92
+            },
+            {
+              "pos": "RB",
+              "player": "C. Hubbard",
+              "team": "CAR",
+              "proj": 17.15
+            },
+            {
+              "pos": "RB",
+              "player": "B. Robinson",
+              "team": "ATL",
+              "proj": 12.99,
+              "status": "Q"
+            },
+            {
+              "pos": "WR",
+              "player": "J. Jefferson",
+              "team": "MIN",
+              "proj": 16.29
+            },
+            {
+              "pos": "WR",
+              "player": "C. Watson",
+              "team": "GB",
+              "proj": 14.74,
+              "status": "Q"
+            },
+            {
+              "pos": "TE",
+              "player": "S. LaPorta",
+              "team": "DET",
+              "proj": 8.8
+            },
+            {
+              "pos": "W/R/T",
+              "player": "M. Golden",
+              "team": "GB",
+              "proj": 14.59
+            },
+            {
+              "pos": "K",
+              "player": "C. Santos",
+              "team": "CHI",
+              "proj": 9.22
+            },
+            {
+              "pos": "DEF",
+              "player": "Panthers",
+              "team": "CAR",
+              "proj": 7.49
+            }
+          ]
+        },
+        "bottom": {
+          "team": "Chef Francisco",
+          "seed": 2,
+          "proj": 160.55,
+          "winPct": 52,
+          "lineup": [
+            {
+              "pos": "QB",
+              "player": "J. Burrow",
+              "team": "CIN",
+              "proj": 36.09,
+              "status": "Q"
+            },
+            {
+              "pos": "QB",
+              "player": "J. Love",
+              "team": "GB",
+              "proj": 29.41
+            },
+            {
+              "pos": "RB",
+              "player": "J. Coleman",
+              "team": "DEN",
+              "proj": 12.43
+            },
+            {
+              "pos": "RB",
+              "player": "R. Stevenson",
+              "team": "NE",
+              "proj": 13.31,
+              "status": "Q"
+            },
+            {
+              "pos": "WR",
+              "player": "J. Smith-Njigba",
+              "team": "SEA",
+              "proj": 18.78
+            },
+            {
+              "pos": "WR",
+              "player": "J. Williams",
+              "team": "DET",
+              "proj": 12.09
+            },
+            {
+              "pos": "TE",
+              "player": "T. Warren",
+              "team": "IND",
+              "proj": 9.91
+            },
+            {
+              "pos": "W/R/T",
+              "player": "O. Gordon II",
+              "team": "MIA",
+              "proj": 10.38,
+              "status": "Q"
+            },
+            {
+              "pos": "K",
+              "player": "E. McPherson",
+              "team": "CIN",
+              "proj": 11.34
+            },
+            {
+              "pos": "DEF",
+              "player": "Seahawks",
+              "team": "SEA",
+              "proj": 6.81
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "final": {
+    "week": 17
+  }
+}

@@ -16,6 +16,11 @@ import { PointsChart } from "./season/PointsChart";
 import { SeasonIntro } from "./season/SeasonIntro";
 import { TopSeed } from "./season/TopSeed";
 import { SEASON_TOTAL, SeasonReview } from "./SeasonReview";
+import { PlayoffSemis, SEMIS_TOTAL } from "./PlayoffSemis";
+import { PlayoffIntro } from "./playoffs/PlayoffIntro";
+import { QFResults } from "./playoffs/QFResults";
+import { SemiBracket } from "./playoffs/SemiBracket";
+import { TaleOfTape } from "./playoffs/TaleOfTape";
 import { RankReveal } from "./scenes/RankReveal";
 import { Scoreboard } from "./scenes/Scoreboard";
 
@@ -40,6 +45,14 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
       />
+      {/* Playoffs: semifinal preview */}
+      <Composition id="PlayoffSemis" component={PlayoffSemis} durationInFrames={SEMIS_TOTAL} fps={30} width={1920} height={1080} />
+      <Folder name="Playoff-Scenes">
+        <Composition id="PlayoffIntro" component={PlayoffIntro} durationInFrames={120} fps={30} width={1920} height={1080} />
+        <Composition id="QFResults" component={QFResults} durationInFrames={240} fps={30} width={1920} height={1080} />
+        <Composition id="SemiBracket" component={SemiBracket} durationInFrames={270} fps={30} width={1920} height={1080} />
+        <Composition id="TaleOfTape" component={TaleOfTape} durationInFrames={360} fps={30} width={1920} height={1080} defaultProps={{ game: 0 }} />
+      </Folder>
       {/* End-of-season review */}
       <Composition id="SeasonReview" component={SeasonReview} durationInFrames={SEASON_TOTAL} fps={30} width={1920} height={1080} />
       <Folder name="Season-Scenes">
